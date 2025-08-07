@@ -1,0 +1,14 @@
+<hibernate-configuration xmlns="http://www.hibernate.org/xsd/orm/cfg">
+    <session-factory>
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/Vinay</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">0000</property>
+
+        <!--Here we are creating the table by passing below arguments-->
+        <!--<property name="hibernate.hbm2ddl.auto">create</property>//This is used to create a table. -->
+        <property name="hibernate.hbm2ddl.auto">update</property> <!--This is used to update the table.-->
+        <property name="hibernate.show_sql">true</property> <!--//command is used to show the query in the output console-->
+
+    </session-factory>
+</hibernate-configuration>
